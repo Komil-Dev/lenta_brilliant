@@ -1,0 +1,871 @@
+{
+  "SiteSettings": [
+    {
+      "id": "settings-1",
+      "site_name": "Lenta Brilliant",
+      "phone": "+998 95 017 22 96",
+      "email": "Gaibnazarovaguzal@gmail.com",
+      "delivery_fee": 0,
+      "instagram_url": "",
+      "telegram_url": "",
+      "hero_title": "Premium bitiruv lentalari",
+      "hero_title_ru": "Премиальные выпускные ленты",
+      "hero_title_en": "Premium graduation ribbons",
+      "hero_subtitle": "Ismingiz, rangingiz va guruhingiz bilan yaratiladigan premium bitiruv lentasi.",
+      "hero_subtitle_ru": "Премиальная лента с вашим именем, цветом и группой.",
+      "hero_subtitle_en": "Premium ribbons personalized with your name, color and group.",
+      "hero_image": "/images/img_01.jpg",
+      "home_video": "",
+      "footer_text": "Bitiruv kuningiz uchun premium, shaxsiylashtirilgan lentalar.",
+      "footer_text_ru": "Премиальные персонализированные ленты для вашего выпускного.",
+      "footer_text_en": "Premium personalized ribbons for your graduation."
+    }
+  ],
+  "Product": [
+    {
+      "id": "PRD-001",
+      "product_code": "LB-001",
+      "name": "Klassik Shampan",
+      "name_ru": "Klassik Shampan",
+      "name_en": "Klassik Shampan",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 89000,
+      "category": "classic",
+      "image": "/images/img_04.png",
+      "colors": [
+        "#f2eee6",
+        "#d7b56d"
+      ],
+      "color_images": [
+        {
+          "color": "#f2eee6",
+          "image": "/images/img_04.png"
+        },
+        {
+          "color": "#d7b56d",
+          "image": "/images/img_05.png"
+        }
+      ],
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "PRD-002",
+      "product_code": "LB-002",
+      "name": "Qora Imzo",
+      "name_ru": "Qora Imzo",
+      "name_en": "Qora Imzo",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 99000,
+      "category": "celebration",
+      "image": "/images/img_05.png",
+      "colors": [
+        "#111111",
+        "#d7b56d"
+      ],
+      "color_images": [
+        {
+          "color": "#111111",
+          "image": "/images/img_06.png"
+        },
+        {
+          "color": "#d7b56d",
+          "image": "/images/img_07.png"
+        }
+      ],
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "PRD-003",
+      "product_code": "LB-003",
+      "name": "Bordo Prestij",
+      "name_ru": "Bordo Prestij",
+      "name_en": "Bordo Prestij",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 95000,
+      "category": "premium",
+      "image": "/images/img_06.png",
+      "colors": [
+        "#6c202d",
+        "#f2eee6"
+      ],
+      "color_images": [
+        {
+          "color": "#6c202d",
+          "image": "/images/img_08.png"
+        },
+        {
+          "color": "#f2eee6",
+          "image": "/images/img_09.png"
+        }
+      ],
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": "PRD-004",
+      "product_code": "LB-004",
+      "name": "Fil Suyagi Minimal",
+      "name_ru": "Fil Suyagi Minimal",
+      "name_en": "Fil Suyagi Minimal",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 85000,
+      "category": "classic",
+      "image": "/images/img_07.png",
+      "colors": [
+        "#f2eee6",
+        "#111111"
+      ],
+      "color_images": [
+        {
+          "color": "#f2eee6",
+          "image": "/images/img_10.png"
+        },
+        {
+          "color": "#111111",
+          "image": "/images/img_11.png"
+        }
+      ],
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
+      "id": "PRD-005",
+      "product_code": "LB-005",
+      "name": "2027 Oltin",
+      "name_ru": "2027 Oltin",
+      "name_en": "2027 Oltin",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 105000,
+      "category": "celebration",
+      "image": "/images/img_08.png",
+      "colors": [
+        "#111111",
+        "#e4c681"
+      ],
+      "color_images": [
+        {
+          "color": "#111111",
+          "image": "/images/img_12.png"
+        },
+        {
+          "color": "#e4c681",
+          "image": "/images/img_13.png"
+        }
+      ],
+      "sort_order": 5,
+      "is_active": true
+    },
+    {
+      "id": "PRD-006",
+      "product_code": "LB-006",
+      "name": "Guruh To‘plami",
+      "name_ru": "Guruh To‘plami",
+      "name_en": "Guruh To‘plami",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 79000,
+      "category": "premium",
+      "image": "/images/img_09.png",
+      "colors": [
+        "#111111",
+        "#f2eee6",
+        "#d7b56d"
+      ],
+      "color_images": [
+        {
+          "color": "#111111",
+          "image": "/images/img_14.png"
+        },
+        {
+          "color": "#f2eee6",
+          "image": "/images/img_15.png"
+        },
+        {
+          "color": "#d7b56d",
+          "image": "/images/img_16.png"
+        }
+      ],
+      "sort_order": 6,
+      "is_active": true
+    },
+    {
+      "id": "PRD-007",
+      "product_code": "LB-007",
+      "name": "Noir Satin",
+      "name_ru": "Noir Satin",
+      "name_en": "Noir Satin",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 109000,
+      "category": "classic",
+      "image": "/images/img_10.png",
+      "colors": [
+        "#111111",
+        "#c5a15f"
+      ],
+      "color_images": [
+        {
+          "color": "#111111",
+          "image": "/images/img_16.png"
+        },
+        {
+          "color": "#c5a15f",
+          "image": "/images/img_17.png"
+        }
+      ],
+      "sort_order": 7,
+      "is_active": true
+    },
+    {
+      "id": "PRD-008",
+      "product_code": "LB-008",
+      "name": "Shampan Chizig‘i",
+      "name_ru": "Shampan Chizig‘i",
+      "name_en": "Shampan Chizig‘i",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 92000,
+      "category": "celebration",
+      "image": "/images/img_11.png",
+      "colors": [
+        "#d7c4a5",
+        "#111111"
+      ],
+      "color_images": [
+        {
+          "color": "#d7c4a5",
+          "image": "/images/img_01.jpg"
+        },
+        {
+          "color": "#111111",
+          "image": "/images/img_02.jpg"
+        }
+      ],
+      "sort_order": 8,
+      "is_active": true
+    },
+    {
+      "id": "PRD-009",
+      "product_code": "LB-009",
+      "name": "Vino Rang",
+      "name_ru": "Vino Rang",
+      "name_en": "Vino Rang",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 97000,
+      "category": "premium",
+      "image": "/images/img_12.png",
+      "colors": [
+        "#5d1b28",
+        "#f4eee5"
+      ],
+      "color_images": [
+        {
+          "color": "#5d1b28",
+          "image": "/images/img_03.jpg"
+        },
+        {
+          "color": "#f4eee5",
+          "image": "/images/img_04.png"
+        }
+      ],
+      "sort_order": 9,
+      "is_active": true
+    },
+    {
+      "id": "PRD-010",
+      "product_code": "LB-010",
+      "name": "Yumshoq Fil Suyagi",
+      "name_ru": "Yumshoq Fil Suyagi",
+      "name_en": "Yumshoq Fil Suyagi",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 87000,
+      "category": "classic",
+      "image": "/images/img_13.png",
+      "colors": [
+        "#eee8dd",
+        "#6b6259"
+      ],
+      "color_images": [
+        {
+          "color": "#eee8dd",
+          "image": "/images/img_05.png"
+        },
+        {
+          "color": "#6b6259",
+          "image": "/images/img_06.png"
+        }
+      ],
+      "sort_order": 10,
+      "is_active": true
+    },
+    {
+      "id": "PRD-011",
+      "product_code": "LB-011",
+      "name": "Grafit 27",
+      "name_ru": "Grafit 27",
+      "name_en": "Grafit 27",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 102000,
+      "category": "celebration",
+      "image": "/images/img_14.png",
+      "colors": [
+        "#39434a",
+        "#d7b56d"
+      ],
+      "color_images": [
+        {
+          "color": "#39434a",
+          "image": "/images/img_07.png"
+        },
+        {
+          "color": "#d7b56d",
+          "image": "/images/img_08.png"
+        }
+      ],
+      "sort_order": 11,
+      "is_active": true
+    },
+    {
+      "id": "PRD-012",
+      "product_code": "LB-012",
+      "name": "Kumush Tun",
+      "name_ru": "Kumush Tun",
+      "name_en": "Kumush Tun",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 104000,
+      "category": "premium",
+      "image": "/images/img_15.png",
+      "colors": [
+        "#272a2c",
+        "#b8b8b8"
+      ],
+      "color_images": [
+        {
+          "color": "#272a2c",
+          "image": "/images/img_09.png"
+        },
+        {
+          "color": "#b8b8b8",
+          "image": "/images/img_10.png"
+        }
+      ],
+      "sort_order": 12,
+      "is_active": true
+    },
+    {
+      "id": "PRD-013",
+      "product_code": "LB-013",
+      "name": "Sinfdoshlar To‘plami",
+      "name_ru": "Sinfdoshlar To‘plami",
+      "name_en": "Sinfdoshlar To‘plami",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 76000,
+      "category": "classic",
+      "image": "/images/img_16.png",
+      "colors": [
+        "#111111",
+        "#f2eee6"
+      ],
+      "color_images": [
+        {
+          "color": "#111111",
+          "image": "/images/img_11.png"
+        },
+        {
+          "color": "#f2eee6",
+          "image": "/images/img_12.png"
+        }
+      ],
+      "sort_order": 13,
+      "is_active": true
+    },
+    {
+      "id": "PRD-014",
+      "product_code": "LB-014",
+      "name": "Universitet Qora",
+      "name_ru": "Universitet Qora",
+      "name_en": "Universitet Qora",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 98000,
+      "category": "celebration",
+      "image": "/images/img_17.png",
+      "colors": [
+        "#111111",
+        "#c5a15f"
+      ],
+      "color_images": [
+        {
+          "color": "#111111",
+          "image": "/images/img_13.png"
+        },
+        {
+          "color": "#c5a15f",
+          "image": "/images/img_14.png"
+        }
+      ],
+      "sort_order": 14,
+      "is_active": true
+    },
+    {
+      "id": "PRD-015",
+      "product_code": "LB-015",
+      "name": "Minimal Bordo",
+      "name_ru": "Minimal Bordo",
+      "name_en": "Minimal Bordo",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 93000,
+      "category": "premium",
+      "image": "/images/img_04.png",
+      "colors": [
+        "#6c202d",
+        "#e7dccb"
+      ],
+      "color_images": [
+        {
+          "color": "#6c202d",
+          "image": "/images/img_15.png"
+        },
+        {
+          "color": "#e7dccb",
+          "image": "/images/img_16.png"
+        }
+      ],
+      "sort_order": 15,
+      "is_active": true
+    },
+    {
+      "id": "PRD-016",
+      "product_code": "LB-016",
+      "name": "Oltin Lahza",
+      "name_ru": "Oltin Lahza",
+      "name_en": "Oltin Lahza",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 108000,
+      "category": "classic",
+      "image": "/images/img_05.png",
+      "colors": [
+        "#c5a15f",
+        "#f7efe3"
+      ],
+      "color_images": [
+        {
+          "color": "#c5a15f",
+          "image": "/images/img_17.png"
+        },
+        {
+          "color": "#f7efe3",
+          "image": "/images/img_01.jpg"
+        }
+      ],
+      "sort_order": 16,
+      "is_active": true
+    },
+    {
+      "id": "PRD-017",
+      "product_code": "LB-017",
+      "name": "Studio Oq",
+      "name_ru": "Studio Oq",
+      "name_en": "Studio Oq",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 88000,
+      "category": "celebration",
+      "image": "/images/img_06.png",
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "color_images": [
+        {
+          "color": "#ffffff",
+          "image": "/images/img_02.jpg"
+        },
+        {
+          "color": "#111111",
+          "image": "/images/img_03.jpg"
+        }
+      ],
+      "sort_order": 17,
+      "is_active": true
+    },
+    {
+      "id": "PRD-018",
+      "product_code": "LB-018",
+      "name": "Qorong‘i Tun",
+      "name_ru": "Qorong‘i Tun",
+      "name_en": "Qorong‘i Tun",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 101000,
+      "category": "premium",
+      "image": "/images/img_07.png",
+      "colors": [
+        "#242628",
+        "#d5c09b"
+      ],
+      "color_images": [
+        {
+          "color": "#242628",
+          "image": "/images/img_04.png"
+        },
+        {
+          "color": "#d5c09b",
+          "image": "/images/img_05.png"
+        }
+      ],
+      "sort_order": 18,
+      "is_active": true
+    },
+    {
+      "id": "PRD-019",
+      "product_code": "LB-019",
+      "name": "2027 Fil Suyagi",
+      "name_ru": "2027 Fil Suyagi",
+      "name_en": "2027 Fil Suyagi",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 96000,
+      "category": "classic",
+      "image": "/images/img_08.png",
+      "colors": [
+        "#eee6d9",
+        "#111111"
+      ],
+      "color_images": [
+        {
+          "color": "#eee6d9",
+          "image": "/images/img_06.png"
+        },
+        {
+          "color": "#111111",
+          "image": "/images/img_07.png"
+        }
+      ],
+      "sort_order": 19,
+      "is_active": true
+    },
+    {
+      "id": "PRD-020",
+      "product_code": "LB-020",
+      "name": "Klassik Qora",
+      "name_ru": "Klassik Qora",
+      "name_en": "Klassik Qora",
+      "description": "Premium bitiruv lentasi. Ism, yil va rang bilan shaxsiylashtirish mumkin.",
+      "description_ru": "Премиальная выпускная лента с персонализацией имени, года и цвета.",
+      "description_en": "Premium graduation ribbon with personalized name, year and color.",
+      "price": 90000,
+      "category": "celebration",
+      "image": "/images/img_09.png",
+      "colors": [
+        "#111111",
+        "#c5a15f"
+      ],
+      "color_images": [
+        {
+          "color": "#111111",
+          "image": "/images/img_08.png"
+        },
+        {
+          "color": "#c5a15f",
+          "image": "/images/img_09.png"
+        }
+      ],
+      "sort_order": 20,
+      "is_active": true
+    }
+  ],
+  "Category": [
+    {
+      "id": "cat-1",
+      "slug": "classic",
+      "name": "Oddiy lentalar",
+      "name_ru": "Классические ленты",
+      "name_en": "Classic ribbons",
+      "description": "Sodda va nafis bitiruv lentalari.",
+      "description_ru": "Сдержанные и элегантные ленты.",
+      "description_en": "Clean and elegant graduation ribbons.",
+      "sort_order": 1,
+      "image": "/images/img_09.png",
+      "featured": true
+    },
+    {
+      "id": "cat-2",
+      "slug": "celebration",
+      "name": "Bayramona lentalar",
+      "name_ru": "Праздничные ленты",
+      "name_en": "Celebration ribbons",
+      "description": "Bayramona va yorqin dizaynlar.",
+      "description_ru": "Праздничные и выразительные дизайны.",
+      "description_en": "Festive and expressive designs.",
+      "sort_order": 2,
+      "image": "/images/img_10.png",
+      "featured": true
+    },
+    {
+      "id": "cat-3",
+      "slug": "premium",
+      "name": "Premium dizaynlar",
+      "name_ru": "Премиум дизайны",
+      "name_en": "Premium designs",
+      "description": "Individual va premium ko‘rinish.",
+      "description_ru": "Индивидуальный премиальный стиль.",
+      "description_en": "Personalized premium style.",
+      "sort_order": 3,
+      "image": "/images/img_11.png",
+      "featured": true
+    },
+    {
+      "id": "cat-4",
+      "slug": "gifts",
+      "name": "Sovg‘alar va aksessuarlar",
+      "name_ru": "Подарки и аксессуары",
+      "name_en": "Gifts & accessories",
+      "description": "Bitiruv uchun qo‘shimcha sovg‘alar.",
+      "description_ru": "Дополнительные подарки к выпускному.",
+      "description_en": "Extra gifts for graduation.",
+      "sort_order": 4,
+      "image": "/images/img_12.png",
+      "featured": true
+    }
+  ],
+  "PortfolioItem": [
+    {
+      "id": "port-1",
+      "title": "Bitiruv loyihasi 1",
+      "title_ru": "Выпускной проект 1",
+      "title_en": "Graduation project 1",
+      "category": "Graduation",
+      "year": 2026,
+      "image": "/images/img_01.jpg",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 1
+    },
+    {
+      "id": "port-2",
+      "title": "Bitiruv loyihasi 2",
+      "title_ru": "Выпускной проект 2",
+      "title_en": "Graduation project 2",
+      "category": "Graduation",
+      "year": 2025,
+      "image": "/images/img_02.jpg",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 2
+    },
+    {
+      "id": "port-3",
+      "title": "Bitiruv loyihasi 3",
+      "title_ru": "Выпускной проект 3",
+      "title_en": "Graduation project 3",
+      "category": "Graduation",
+      "year": 2024,
+      "image": "/images/img_03.jpg",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 3
+    },
+    {
+      "id": "port-4",
+      "title": "Bitiruv loyihasi 4",
+      "title_ru": "Выпускной проект 4",
+      "title_en": "Graduation project 4",
+      "category": "Graduation",
+      "year": 2026,
+      "image": "/images/img_04.png",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 4
+    },
+    {
+      "id": "port-5",
+      "title": "Bitiruv loyihasi 5",
+      "title_ru": "Выпускной проект 5",
+      "title_en": "Graduation project 5",
+      "category": "Graduation",
+      "year": 2025,
+      "image": "/images/img_05.png",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 5
+    },
+    {
+      "id": "port-6",
+      "title": "Bitiruv loyihasi 6",
+      "title_ru": "Выпускной проект 6",
+      "title_en": "Graduation project 6",
+      "category": "Graduation",
+      "year": 2024,
+      "image": "/images/img_06.png",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 6
+    },
+    {
+      "id": "port-7",
+      "title": "Bitiruv loyihasi 7",
+      "title_ru": "Выпускной проект 7",
+      "title_en": "Graduation project 7",
+      "category": "Graduation",
+      "year": 2026,
+      "image": "/images/img_07.png",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 7
+    },
+    {
+      "id": "port-8",
+      "title": "Bitiruv loyihasi 8",
+      "title_ru": "Выпускной проект 8",
+      "title_en": "Graduation project 8",
+      "category": "Graduation",
+      "year": 2025,
+      "image": "/images/img_08.png",
+      "description": "Lenta Brilliant portfolio",
+      "description_ru": "Проект Lenta Brilliant",
+      "description_en": "Lenta Brilliant project",
+      "sort_order": 8
+    }
+  ],
+  "Testimonial": [
+    {
+      "id": "test-1",
+      "customer_name": "Dilnoza",
+      "school": "Maktab bitiruvchisi",
+      "quote": "Lentalar juda chiroyli va sifatli tayyorlandi.",
+      "quote_ru": "Ленты получились очень красивыми и качественными.",
+      "quote_en": "The ribbons were beautiful and high quality.",
+      "avatar": "",
+      "sort_order": 1,
+      "is_demo": true
+    },
+    {
+      "id": "test-2",
+      "customer_name": "Aziza",
+      "school": "Universitet guruhi",
+      "quote": "Dizaynni tanlash juda qulay bo‘ldi.",
+      "quote_ru": "Было очень удобно выбрать дизайн.",
+      "quote_en": "Choosing the design was very convenient.",
+      "avatar": "",
+      "sort_order": 2,
+      "is_demo": true
+    }
+  ],
+  "TrustedInstitution": [
+    {
+      "id": "inst-12",
+      "name": "12-maktab",
+      "name_ru": "Школа №12",
+      "name_en": "School No. 12",
+      "sort_order": 1,
+      "type": "school"
+    },
+    {
+      "id": "inst-21",
+      "name": "21-maktab",
+      "name_ru": "Школа №21",
+      "name_en": "School No. 21",
+      "sort_order": 2,
+      "type": "school"
+    },
+    {
+      "id": "inst-45",
+      "name": "45-maktab",
+      "name_ru": "Школа №45",
+      "name_en": "School No. 45",
+      "sort_order": 3,
+      "type": "school"
+    },
+    {
+      "id": "inst-67",
+      "name": "67-maktab",
+      "name_ru": "Школа №67",
+      "name_en": "School No. 67",
+      "sort_order": 4,
+      "type": "school"
+    },
+    {
+      "id": "inst-89",
+      "name": "89-maktab",
+      "name_ru": "Школа №89",
+      "name_en": "School No. 89",
+      "sort_order": 5,
+      "type": "school"
+    },
+    {
+      "id": "inst-101",
+      "name": "101-maktab",
+      "name_ru": "Школа №101",
+      "name_en": "School No. 101",
+      "sort_order": 6,
+      "type": "school"
+    },
+    {
+      "id": "inst-lyceum-1",
+      "name": "1-son akademik litsey",
+      "name_ru": "Академический лицей №1",
+      "name_en": "Academic Lyceum No. 1",
+      "type": "lyceum",
+      "sort_order": 7
+    },
+    {
+      "id": "inst-lyceum-2",
+      "name": "2-son akademik litsey",
+      "name_ru": "Академический лицей №2",
+      "name_en": "Academic Lyceum No. 2",
+      "type": "lyceum",
+      "sort_order": 8
+    },
+    {
+      "id": "inst-univ-1",
+      "name": "Universitet hamkorlari",
+      "name_ru": "Университеты-партнёры",
+      "name_en": "University partners",
+      "type": "university",
+      "sort_order": 9
+    }
+  ],
+  "Order": [],
+  "ContactMessage": []
+}
