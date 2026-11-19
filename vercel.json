@@ -1,0 +1,20 @@
+{
+	"rewrites": [
+		{
+			"source": "/api/:path*",
+			"destination": "https://lenta-brilliant.onrender.com/api/:path*"
+		},
+		{
+			"source": "/uploads/:path*",
+			"destination": "https://lenta-brilliant.onrender.com/uploads/:path*"
+		},
+		{
+			"source": "/images/:path*",
+			"destination": "https://lenta-brilliant.onrender.com/images/:path*"
+		},
+		{
+			"source": "/(.*)",
+			"destination": "/index.html"
+		}
+	]
+}
