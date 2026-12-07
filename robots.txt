@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://lenta-brilliant.onrender.com/sitemap.xml
