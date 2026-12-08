@@ -1,1 +1,1 @@
-Lenta Brilliant Project for Ribbons
+Lenta Brilliant Project for School and University Graduataion Ribbons 
