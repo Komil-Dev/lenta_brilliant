@@ -1,6 +1,6 @@
 import * as React from "react"
 
-const FALLBACK_IMAGE_URL = "/images/img_04.png"
+const FALLBACK_IMAGE_URL = "/images/sharfli_lenta.png.jpg"
 
 export const Image = React.forwardRef(({ src, alt = "", onError, ...props }, ref) => {
   const [failed, setFailed] = React.useState(false)
