@@ -15,7 +15,14 @@ const FALLBACK_CATEGORIES = [
 export default function CategoriesSection() {
   const { data = [] } = useCategories();
   const { t } = useLanguage();
-  const source = data.length ? data : FALLBACK_CATEGORIES;
+
+const source = data.length
+  ? data.map((category, index) => ({
+      ...category,
+      image: FALLBACK_CATEGORIES[index]?.image || category.image,
+    }))
+  : FALLBACK_CATEGORIES;
+
   const featured = source.filter((c) => c.featured !== false).slice(0, 4);
 
   return (
